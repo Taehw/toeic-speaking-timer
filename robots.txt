@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taehw.github.io/toeic-speaking-timer/sitemap.xml
